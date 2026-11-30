@@ -43,13 +43,6 @@ The repository supports reproduction of the reported analyses. It does not inclu
     └── supplementary_analyses.py
 ```
 
-## Input files
-
-| Argument | Content | Required columns |
-|---|---|---|
-| `--diary-csv` | utterance-level acoustic features (output of `acoustic_feature_extraction.py`) | `prt`, `day`, acoustic feature columns |
-| `--vocab-csv` | one row per spoken word with its lexical category | `prt`, `day`, `word`, `main_domain`, `sub_domain` |
-| `--survey-csv` | one row per participant | `prt`, `phq9_1st`, `age`, `gender` |
 
 ## Model features
 
