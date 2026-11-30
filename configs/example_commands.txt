@@ -1,0 +1,8 @@
+# 1. Candidate acoustic feature extraction
+python src/acoustic_feature_extraction.py --target-folder /path/to/sound --save-diary-csv outputs/diary_features.csv --save-start-csv outputs/start_recording_features.csv
+
+# 2. Main analyses (binary classification, demographic baseline, reduced model, temporal analyses)
+python src/main_analysis.py --diary-csv outputs/diary_features.csv --vocab-csv /path/to/embedded_words.csv --survey-csv /path/to/survey.csv --out-dir results/main
+
+# 3. Supplementary analyses (Figures S1-S5, Table S1)
+python src/supplementary_analyses.py --diary-csv outputs/diary_features.csv --vocab-csv /path/to/embedded_words.csv --survey-csv /path/to/survey.csv --out-dir results/supplementary
