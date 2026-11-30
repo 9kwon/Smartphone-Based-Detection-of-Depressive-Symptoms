@@ -4,7 +4,7 @@ Public release of the analysis code for the manuscript above.
 
 The repository supports reproduction of the reported analyses. It does not include the study data or the full curated Korean lexical resource (see "What is not included").
 
-## What is included
+## Included
 
 - `src/acoustic_feature_extraction.py`
   - candidate acoustic feature extraction from sliced WAV files
@@ -25,12 +25,6 @@ The repository supports reproduction of the reported analyses. It does not inclu
   - category-level mapping for the nine lexical features of the main model
 - `requirements.txt`
   - package versions used for the reported analyses
-
-## What is not included
-
-- raw audio recordings and participant-level data (not publicly shareable under the informed-consent terms)
-- the full Korean lexicon used for rule-based word-to-subdomain assignment
-- occupation-specific vocabulary lists and the misspelling normalization dictionary
 
 ## Repository structure
 
